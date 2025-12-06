@@ -1,0 +1,30 @@
+header, nav, main, footer {
+    max-width: 60rem;
+    margin: auto;
+}
+
+nav ul {
+    justify-content: flex-end;
+    li a {
+        padding: .6rem 1.4rem;
+        font-size: 1rem;
+    }
+}
+
+main {
+    padding: 3rem 0;
+}
+
+main h1 {
+    font-size: 2.3rem;
+    margin-bottom: 1rem;
+}
+
+video {
+    max-width: 700px;
+}
+
+details {
+    max-width: 700px;
+    margin: 1.5rem auto;
+}

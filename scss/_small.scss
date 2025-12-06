@@ -1,0 +1,130 @@
+/* Prevent adjustments of font size after orientation changes.  */
+html {
+    -moz-text-size-adjust: none;
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
+    height: 100%;
+  }
+  
+  /*---- apply a natural box layout model to all elements -------*/
+  * {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+
+  body {
+    height: 100%;
+    font-family: $defaultFont;
+    font-weight: $normalWeight;
+    color: $fontColor;
+    background-color: $whiteColor;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+#headerWrapper {
+    background-color: $primaryColor;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 1rem $gutter;
+    gap: 12px;
+    h1 {
+        margin: 0;
+        font-size: 1.5rem;
+        font-weight: $boldWeight;
+        color: $accentColor;
+    }
+}
+
+#navWrapper {
+    background-color: $secondaryColor;
+}
+
+nav {
+    ul {
+        padding: 0;
+        margin: 0;
+    }
+    ul li {
+        list-style-type: none;
+    }
+    ul li a {
+        color: $whiteColor;
+        text-align: center;
+        text-decoration: none;
+        display: block;
+        padding: .8rem $gutter;
+        border-bottom: dashed 1px $accentColor;
+    }
+}
+ul li:last-child a {
+    border-bottom: none;
+}
+
+ul li.active a {
+    color: $primaryColor;
+    font-weight: $normalWeight;
+    background-color: $accentColor;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+}
+
+#mainWrapper {
+    padding: 1rem;
+}
+
+main h1 {
+    font-size: 1.6rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-left: 6px solid $accentColor;
+    padding-left: .5rem;
+}
+
+video {
+    width: 100%;
+    max-width: 800px;
+    margin: 1rem auto;
+    display: block;
+    border-radius: 8px;
+    background-color: #000;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+
+details {
+    margin: 1rem 0;
+    padding: 1rem;
+    border: 1px solid $secondaryColor;
+    border-radius: 8px;
+    background-color: #f7faf7;
+    summary {
+        cursor: pointer;
+        font-weight: $boldWeight;
+        padding: .5rem 0;
+        color: $primaryColor;
+    }
+    p {
+        margin-top: .5rem;
+    }
+}
+
+#footerWrapper {
+    background-color: $primaryColor;
+}
+
+footer {
+    padding: 0.5rem $gutter;
+    p {
+        margin: 0;
+        font-weight: $lightWeight;
+        text-align: center;
+        color: $accentColor;
+    }
+}

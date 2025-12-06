@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Green Apple Architecture</title>
+    <meta name="description" content="Green Apple Architecture">
+    <meta name="author" content="Micah Kariya">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google font stuff-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+    <link href="css/styles.min.css" rel="stylesheet">
+
+    <!-- fav icon stuff -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+</head>
+<body>
+    <div id="headerWrapper">
+        <header>
+        <img src="images/logo-1x.png" 
+            srcset="images/logo-1x.png 1x, images/logo-2x.png 2x, images/logo-3x.png 3x" 
+            alt="logo" width="40" height="40">
+        <h1>Green Apple Architecture</h1>
+        </header>
+    </div>
+
+    <div id="navWrapper">
+        <nav>
+            <ul>
+                <li class="active"><a href="#">Learn</a></li>
+                <li><a href="#">Practice</a></li>
+                <li><a href="#">Implement</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div id="mainWrapper">
+        <main>
+            <picture class="hero">
+                <source media="(min-width: 300px) and (max-width:699px)" srcset="images/hero-small.webp">
+                <source media="(min-width: 700px) and (max-width:1099px)" srcset="images/hero-medium.webp">
+                <source media="(min-width: 1100px) and (max-width:1500px)" srcset="images/hero-large.webp">
+                <img src="images/hero-default.webp" alt="parkcity" width="16" height="9">
+            </picture>
+
+            <h1>My Video Captions</h1>
+            <video controls>
+                <source src="media/project-hb.mp4" type="video/mp4" />
+                <source src="media/project-hb.webm" type="video/webm" />
+                <track
+                  label="English"
+                  kind="subtitles"
+                  srclang="en"
+                  src="media/micah-en.vtt"
+                  default />
+                <track
+                  label="Español"
+                  kind="subtitles"
+                  srclang="es"
+                  src="media/micah-es.vtt" />
+              </video>
+              <details> 
+                <summary>Video Transcript</summary>
+                <p>How's it going? Good. Good. Let me put my seat belt. Oh my gosh. So, did I have to talk now? Yeah. Yeah. Talk loud. Talk loud. Just checking. Don't crash here. It is necessary to crash. No.</p>
+                <p>So, where we are heading? To the theater. Which one? to Cinemark to watch the Jujutsu kaisen movie that I hear that has like a bunch of it's more recap than that movie and a lot of people is mad but those movies are usually that the only one that I feel like wasn't that was the chainsaw man that was actually very that was good good I think it usually a different story than like yeah it wasn't it wasn't a recap so that's that's the whole point I hate recaps so okay we're good Probably. Did you know Jujutsu Kaisen called JJK in United States? I mean, it would be a lot easier to say it, right? Oh, yeah. Yeah. Yeah.</p>
+              </details>
+        </main>
+    </div>
+
+    <div id="footerWrapper">
+        <footer>
+            <p>&copy; <span id="year">x</span> &bull; Micah Kariya</p>
+        </footer>
+    </div>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
